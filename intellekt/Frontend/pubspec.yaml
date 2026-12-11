@@ -1,0 +1,65 @@
+name: intellekt
+description: IntelleKt - AI-powered Engineering Mathematics learning assistant.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Networking
+  dio: ^5.8.0+1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Storage
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.5.3
+
+  # Maths rendering and typography
+  flutter_math_fork: 0.7.3 # 0.7.4 needs Flutter >3.29
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+
+flutter:
+  uses-material-design: true
+
+# App icon and launch screen, generated from assets/branding/ (rendered from
+# the IntelleKtLogo widget). Regenerate after changing the images with:
+#   dart run flutter_launcher_icons
+#   dart run flutter_native_splash:create
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/branding/app_icon.png
+  adaptive_icon_background: assets/branding/adaptive_background.png
+  adaptive_icon_foreground: assets/branding/adaptive_foreground.png
+  min_sdk_android: 21
+
+flutter_native_splash:
+  android: true
+  ios: false
+  web: false
+  color: "#F7F8FC" # AppColors.background
+  image: assets/branding/splash_logo.png
+  color_dark: "#0B0F1A" # AppColors.darkBackground
+  image_dark: assets/branding/splash_logo.png
+  android_12:
+    color: "#F7F8FC"
+    image: assets/branding/splash_android12.png
+    color_dark: "#0B0F1A"
+    image_dark: assets/branding/splash_android12.png
